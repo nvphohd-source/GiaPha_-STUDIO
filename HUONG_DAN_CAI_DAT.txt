@@ -1,0 +1,209 @@
+================================================================================
+              GIA PHẢ STUDIO (GPStudio) - PHẦN MỀM QUẢN LÝ DÒNG HỌ
+            HƯỚNG DẪN CÀI ĐẶT, KÍCH HOẠT & XỬ LÝ CẢNH BÁO WINDOWS
+================================================================================
+
+LỜI NGỎ TỪ TÁC GIẢ
+--------------------------------------------------------------------------------
+Kính chào các bác, các anh chị và quý dòng họ,
+
+"Gia Phả Studio" là phần mềm quản lý gia phả điện tử toàn diện dành cho máy
+tính Windows (10 / 11 - 64-bit), tích hợp đầy đủ các nghiệp vụ: quản lý phả hệ
+đa thế hệ, vẽ 4 chế độ phả đồ Vector in sách và treo Từ đường, tự động biên
+soạn tiểu sử - phả ký - tộc ước, quản lý tài chính - suất đinh, 6 phân hệ phụ
+khảo dòng họ, tra cứu danh xưng 3 miền (Bắc - Trung - Nam), lịch vạn niên và
+tra cứu lý số - tử vi ngoại tuyến.
+
+Phần mềm được xây dựng với tâm huyết gìn giữ cội nguồn và chia sẻ MIỄN PHÍ
+HOÀN TOÀN cho cộng đồng — không kinh doanh, không quảng cáo, không thu phí
+dưới mọi hình thức.
+
+Cam kết về an toàn & quyền riêng tư:
+  * Chạy 100% NGOẠI TUYẾN (Offline) ngay trên máy tính cá nhân của bạn.
+  * Toàn bộ dữ liệu gia phả, ảnh chân dung, sổ sách tài chính đều lưu cục bộ
+    trên ổ cứng của bạn, KHÔNG gửi lên máy chủ bên ngoài, KHÔNG thu thập thông
+    tin cá nhân và KHÔNG chứa mã độc.
+
+
+================================================================================
+PHẦN 1: PHÂN BIỆT 2 BỘ TẢI VỀ (BẢN CÀI ĐẶT & BẢN CHẠY NGAY PORTABLE)
+================================================================================
+Khi tải phần mềm từ trang phát hành chính thức của tác giả, bạn có thể chọn một
+trong hai bộ tệp sau (tính năng và dữ liệu hoàn toàn giống nhau):
+
+1. Bản Cài đặt (GPStudio Setup.EXE / GPStudio.Setup.EXE):
+   - Cài đặt cố định vào máy tính Windows, tự động tạo biểu tượng lối tắt
+     ngoài màn hình Desktop và trong Start Menu.
+   - Phù hợp khi sử dụng lâu dài trên máy tính cá nhân hoặc máy tính đặt tại
+     Nhà thờ họ.
+
+2. Bản Chạy ngay không cần cài (GPStudio Portable.EXE / GPStudio.Portable.EXE):
+   - Không cần cài đặt vào hệ thống Windows; chỉ cần chép vào một thư mục
+     riêng trên ổ đĩa hoặc USB mang đi họp họ là mở chạy ngay.
+   - Toàn bộ cơ sở dữ liệu, ảnh tư liệu và bản sao lưu sẽ tự động lưu gọn
+     trong thư mục "data" nằm ngay cạnh tệp chạy.
+
+
+================================================================================
+PHẦN 2: VÌ SAO WINDOWS HOẶC PHẦN MỀM DIỆT VIRUS HIỆN CẢNH BÁO LẦN ĐẦU?
+================================================================================
+Khi tải tệp ứng dụng về máy tính Windows lần đầu, bạn có thể gặp một trong các
+thông báo sau:
+  1. Màn hình xanh: "Windows protected your PC" (Windows SmartScreen).
+  2. Hộp thoại trắng: "Smart App Control blocked an app that may be unsafe".
+  3. Cảnh báo từ phần mềm diệt virus bên thứ ba (BKAV, Kaspersky, Avast...).
+
+XIN ĐỪNG LO LẮNG - ĐÂY KHÔNG PHẢI LÀ VIRUS HAY MÃ ĐỘC!
+
+Nguyên nhân:
+  Để không bị Windows hỏi xác nhận, các hãng phần mềm thương mại phải mua
+  "Chứng chỉ chữ ký số" (Code Signing Certificate) trả phí hàng năm rất cao
+  từ các tổ chức chứng thực quốc tế. Vì Gia Phả Studio là phần mềm phi lợi
+  nhuận chia sẻ miễn phí cho cộng đồng, tệp ứng dụng không đăng ký chứng chỉ
+  thương mại nên Windows tự động hiển thị cảnh báo "Không xác minh được nhà
+  phát hành" (Unknown publisher).
+
+
+================================================================================
+PHẦN 3: HƯỚNG DẪN CÀI ĐẶT & KHỞI CHẠY TỪNG BƯỚC (CẦM TAY CHỈ VIỆC)
+================================================================================
+
+BƯỚC 1: GIẢI NÉN GỌN GÀNG TRƯỚC KHI CHẠY (NẾU NHẬN QUA ZALO / TỆP NÉN)
+--------------------------------------------------------------------------------
+* Nếu bạn tải về tệp nén (.zip / .rar) hoặc nhận tệp qua Zalo (Zalo thường tự
+  đóng gói tệp .exe thành một tệp nén .zip):
+  1. Nhấp chuột phải vào tệp nén -> chọn "Extract All..." (hoặc Giải nén).
+  2. Chép tệp ứng dụng (.EXE) ra một thư mục ngắn, dễ tìm trên ổ dữ liệu như:
+     D:\GiaPhaStudio\ (tránh chạy trực tiếp bên trong tệp nén hoặc thư mục
+     lồng quá nhiều lớp).
+
+BƯỚC 2: GỠ KHÓA NGUỒN GỐC TỆP (UNBLOCK)
+--------------------------------------------------------------------------------
+(Áp dụng cho mọi tệp tải từ GitHub, Google Drive hoặc Zalo về máy tính)
+  1. Nhấp chuột phải vào tệp ứng dụng (.EXE) vừa tải về.
+  2. Chọn "Properties" (Thuộc tính) ở dòng cuối cùng.
+  3. Ở thẻ "General", nhìn xuống góc dưới cùng: nếu thấy ô "Unblock" (Mở khóa)
+     thì tích dấu chọn vào ô đó.
+  4. Bấm "Apply" -> bấm "OK".
+  (Nếu không thấy dòng "Unblock" nghĩa là tệp không bị khóa, chuyển sang Bước 3).
+
+BƯỚC 3: VƯỢT QUA MÀN HÌNH XANH WINDOWS SMARTSCREEN
+--------------------------------------------------------------------------------
+  1. Nhấp đúp chuột trái vào tệp ứng dụng (.EXE) để mở.
+  2. Nếu hiện bảng xanh "Windows protected your PC":
+     - Bấm vào dòng chữ nhỏ "More info" (Thông tin thêm) ở giữa bảng.
+     - Sau đó bấm nút "Run anyway" (Vẫn chạy) ở góc dưới bên phải.
+  3. Nếu máy có cài thêm phần mềm diệt virus (như BKAV, Kaspersky...) và bị
+     tạm giữ tệp, hãy mở phần mềm diệt virus -> vào mục "Cách ly" (Quarantine)
+     -> chọn "Khôi phục & Thêm vào vùng tin cậy" (Restore & Exclude).
+
+BƯỚC 4: HOÀN TẤT THEO TỪNG LOẠI BẢN TẢI VỀ
+--------------------------------------------------------------------------------
+* Trường hợp A — Nếu bạn dùng Bản Cài đặt (GPStudio Setup):
+  - Chương trình cài đặt được thiết lập mặc định cài vào ổ dữ liệu:
+    D:\GIAPHA (hoặc E:\GIAPHA nếu máy không có ổ D).
+  - Khuyến nghị: NÊN GIỮ NGUYÊN đường dẫn trên ổ D:\ (tránh cài vào ổ C:\)
+    để sau này nếu máy tính có phải cài lại Windows thì toàn bộ cơ sở dữ liệu
+    gia phả của dòng họ vẫn còn nguyên vẹn.
+  - Bấm "Next" -> "Install" -> "Finish" để hoàn tất, sau đó mở biểu tượng
+    "Gia Phả Studio" ngoài màn hình Desktop.
+
+* Trường hợp B — Nếu bạn dùng Bản Chạy ngay (GPStudio Portable):
+  - Đặt tệp "GPStudio Portable.EXE" vào riêng một thư mục cố định (ví dụ:
+    D:\GiaPhaStudio\) và nhấp đúp mở lên dùng trực tiếp.
+  - Lưu ý: Không xóa thư mục "data" tự sinh ra bên cạnh tệp chạy vì đây là
+    nơi lưu toàn bộ sổ sách và ảnh gia phả của bạn.
+
+
+================================================================================
+PHẦN 4: XỬ LÝ RIÊNG TRÊN MÁY WINDOWS 11 BÁO "SMART APP CONTROL BLOCKED"
+================================================================================
+Trên một số máy cài mới Windows 11, tính năng "Smart App Control" có thể chặn
+thẳng các phần mềm chưa có chữ ký số thương mại và KHÔNG hiển thị nút
+"Run anyway" (chỉ hiện 2 nút "Okay" và "Get apps from the Store").
+
+Cách kiểm tra và xử lý:
+  1. Mở nút Start (góc dưới bên trái) -> gõ tìm "Windows Security" và mở lên.
+  2. Chọn mục "App & browser control" (Kiểm soát ứng dụng & trình duyệt).
+  3. Bấm vào dòng "Smart App Control settings".
+  4. Nếu thấy đang chọn "On", bạn có thể chuyển sang "Off" và bấm xác nhận,
+     sau đó chạy lại tệp ứng dụng (.EXE).
+
+  * Lưu ý quan trọng để bạn chủ động cân nhắc:
+    - Tắt "Smart App Control" KHÔNG làm mất khả năng chống virus của máy tính
+      (Windows Defender vẫn quét và bảo vệ máy bình thường).
+    - Tuy nhiên, theo quy định của Microsoft trên Windows 11, một khi đã
+      chuyển Smart App Control sang "Off" thì không thể bật lại tính năng này
+      nếu không cài lại/đặt lại Windows. Nếu không muốn tắt trên máy đang dùng,
+      bạn có thể chạy phần mềm trên một máy tính Windows khác.
+
+
+================================================================================
+PHẦN 5: KÍCH HOẠT DÙNG THỬ DEMO & NHẬN KEY CHÍNH THỨC MIỄN PHÍ
+================================================================================
+1. Trải nghiệm ngay bằng Dữ liệu mẫu DEMO có sẵn:
+   - Cả hai bộ tải về đều tích hợp sẵn bộ cơ sở dữ liệu mẫu DEMO đầy đủ
+     (nhiều thế hệ, phả đồ hoàn chỉnh, sổ thu chi tài chính, 6 phân hệ phụ
+     khảo kèm ảnh tư liệu và văn bản mẫu).
+   - Tại màn hình Kích hoạt lần đầu, chỉ cần bấm nút "Điền mã Demo" (hoặc
+     tự nhập Tên người dùng: demo | Mã kích hoạt: ABCDE - ABCDE - ABCDE)
+     -> bấm "Kích Hoạt Bản Quyền" để vào xem thử toàn bộ tính năng.
+
+2. Nhận Key kích hoạt chính thức (Miễn phí 100% trọn đời):
+   - Mỗi Key chính thức được cấp riêng theo Tên dòng họ hoặc Tên người đăng
+     ký và sử dụng ngoại tuyến vĩnh viễn.
+   - Để nhận Key, bạn chỉ cần nhắn "Tên dòng họ / Tên người đăng ký" về trực
+     tiếp cho tác giả qua Zalo hoặc Email ở mục cuối tài liệu này.
+   - Khi đã có Key chính thức, bạn có thể nhập ngay lúc mới mở hoặc chuyển
+     đổi qua lại giữa chế độ DEMO và Dữ liệu Chính thức bất cứ lúc nào tại:
+     "Hệ thống" -> "Cấu hình Hệ thống" -> thẻ "Cấu hình Dữ liệu / Chế độ".
+
+
+================================================================================
+PHẦN 6: HƯỚNG DẪN SỬ DỤNG NHANH, CẬP NHẬT & BẢO VỆ DỮ LIỆU DÒNG HỌ
+================================================================================
+1. Mở Sổ tay Hướng dẫn Sử dụng chi tiết:
+   - Bất cứ lúc nào đang sử dụng, nhấn phím [F1] trên bàn phím (hoặc bấm nút
+     "Trợ giúp" ở góc dưới màn hình) để mở Sổ tay Hướng dẫn từng bước; có thể
+     xuất ra tệp PDF khổ A4 để in đóng quyển cho ban biên tập dòng họ.
+
+2. Chọn vùng miền xưng hô & giao diện hiển thị:
+   - Vào "Hệ thống" -> "Cấu hình Hệ thống" -> thẻ "Cấu hình Gia phả" để chọn
+     vùng miền xưng hô (Miền Bắc, Miền Trung hoặc Miền Nam) và tùy chỉnh
+     thổ ngữ quen gọi của địa phương.
+   - Có thể chọn giao diện nền Giấy dó truyền thống, Sáng (Light) hoặc Tối
+     (Dark) dịu mắt phù hợp với môi trường làm việc.
+
+3. Cập nhật phiên bản mới 1 chạm trong mục "About":
+   - Phần mềm hoạt động 100% ngoại tuyến mặc định; chỉ kết nối mạng khi bạn
+     chủ động mở mục "About" (góc dưới cột trái) và bấm "Kiểm tra phiên bản
+     mới".
+   - Khi có bản nâng cấp, hệ thống tự nhận diện đúng bản Portable hoặc Setup
+     bạn đang dùng, tải về an toàn, khởi chạy bản mới và dọn sạch tệp thừa
+     mà vẫn giữ nguyên 100% dữ liệu gia phả.
+
+4. Ba quy tắc vàng bảo vệ dữ liệu dòng họ:
+   - Ghi chép / in giấy Mã Khôi Phục Khẩn Cấp (RCV-...): Ngay khi tạo tài
+     khoản Quản trị Tối cao đầu tiên, hãy lưu giữ cẩn thận mã này kẹp vào sổ
+     gia phả giấy phòng trường hợp quên mật khẩu đăng nhập.
+   - Sao lưu định kỳ ra bên ngoài máy tính: Sau mỗi đợt cập nhật thành viên
+     hoặc chốt sổ tài chính, vào "Hệ thống" -> "Cấu hình Hệ thống" -> thẻ
+     "Cấu hình Dữ liệu" -> bấm "Tải Về Gói Sao Lưu Trọn Gói (.zip)" và chép
+     tệp .zip cất sang USB hoặc Google Drive cá nhân.
+   - Thoát ứng dụng an toàn: Khi làm việc xong, hãy bấm nút "Thoát ứng dụng"
+     ở góc dưới cột trái để phần mềm đóng trọn vẹn cơ sở dữ liệu trước khi
+     tắt máy tính.
+
+
+================================================================================
+THÔNG TIN TÁC GIẢ & KÊNH HỖ TRỢ CỘNG ĐỒNG
+--------------------------------------------------------------------------------
+  Phần mềm   : Gia Phả Studio (GPStudio) - Chia sẻ miễn phí cộng đồng
+  Tác giả    : Nguyễn Văn Phơ
+  Zalo / ĐT  : 0976.913.318
+  Email      : nvphohd@gmail.com
+  Trang tải  : https://github.com/nvphohd-source/GiaPha_-STUDIO/releases/latest
+
+Chúc các bác, các anh chị sức khỏe và lưu giữ trọn vẹn gia phả dòng họ
+cho muôn đời con cháu!
+================================================================================
