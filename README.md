@@ -12,8 +12,8 @@
 2. **Bản Installer (`GPStudio.Setup.V1.2.13.EXE`):*131 Mb* Cài đặt cố định vào Windows, tự tạo lối tắt Desktop & Start Menu.
 
 **Mã kiểm tra toàn vẹn SHA-256:**
-- `GPStudio.Portable.V1.2.13.EXE`: `SHA-256: 69c16e124b15117fea63264924c341eafc996776f2458e4bbbff7f684f92486a`
-- `GPStudio.Setup.V1.2.13.EXE`: `SHA-256: 728001333a8e770c9dcfbccf61ba214e6f397149ab962c10af6556209d22e692`
+- `GPStudio.Portable.V1.2.13.EXE`: `SHA-256: 51e0c3405e46d45d24b9a5d83806ee0280609e6792962ccd263999f444b26907`
+- `GPStudio.Setup.V1.2.13.EXE`: `SHA-256: 0cbf87b62f47bfb17714d23c59858be1b8eb09585f1054030053eeb965d05c99`
 
 ### Hướng dẫn nhanh:
 - **Windows SmartScreen báo xanh lần đầu:** Bấm **More info** → **Run anyway**.
