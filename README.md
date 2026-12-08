@@ -29,12 +29,12 @@ Truy cập mục **[Releases (Bản mới nhất)](../../releases/latest)** đ�
 
 | Phiên bản | Tệp tải về | Dung lượng | Phù hợp cho ai? |
 | :--- | :--- | :--- | :--- |
-| **Bản Portable (Chạy ngay)** | `GPStudio.Portable.V1.2.12.EXE` | `104 MB` | Không cần cài đặt. Chép vào ổ đĩa hoặc USB mang đi họp họ, mở lên là dùng ngay. |
-| **Bản Cài đặt (Installer)** | `GPStudio.Setup.V1.2.12.EXE` | `132 MB` | Cài đặt cố định vào máy tính Windows, tự tạo biểu tượng ngoài màn hình Desktop & Start Menu. |
+| **Bản Portable (Chạy ngay)** | `GPStudio.Portable.V1.2.12.EXE` | `102 MB` | Không cần cài đặt. Chép vào ổ đĩa hoặc USB mang đi họp họ, mở lên là dùng ngay. |
+| **Bản Cài đặt (Installer)** | `GPStudio.Setup.V1.2.12.EXE` | `130 MB` | Cài đặt cố định vào máy tính Windows, tự tạo biểu tượng ngoài màn hình Desktop & Start Menu. |
 
 **Mã kiểm tra toàn vẹn SHA-256:**
-- `GPStudio.Portable.V1.2.12.EXE`: `DIEN_MA_SHA256_PORTABLE_VAO_DAY`
-- `GPStudio.Setup.V1.2.12.EXE`: `DIEN_MA_SHA256_SETUP_VAO_DAY`
+- `GPStudio.Portable.V1.2.12.EXE`: `SHA-256: 17fc8402f466b061647b4e1f1a72122b39c808cbee9d35888d7167b70fcf36f3`
+- `GPStudio.Setup.V1.2.12.EXE`: `SHA-256: ca13eb30b3b57b7becd41c0d0981aef0d5dd450ae695a47067ff996b6f82e203`
 
 ---
 
