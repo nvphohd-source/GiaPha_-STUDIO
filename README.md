@@ -34,8 +34,8 @@ Truy cập mục **[Releases (Bản mới nhất)](../../releases/latest)** đ�
 | **Bản Cài đặt (Installer)** | `GPStudio.Setup.V1.2.14.EXE` | `131 MB` | Cài đặt cố định vào máy tính Windows, tự tạo biểu tượng ngoài màn hình Desktop & Start Menu. |
 
 **Mã kiểm tra toàn vẹn SHA-256:**
-- `GPStudio.Portable.V1.2.14.EXE`: `SHA-256: 59afe61bc230241b58751d9680266885446e529c95faca0cc9c3237400147f5d`
-- `GPStudio.Setup.V1.2.14.EXE`: `SHA-256: e17de5c67341faa6ad2f4cca9d5851494d2cf29fff380e38116c09619505b900`
+- `GPStudio.Portable.V1.2.14.EXE`: `SHA-256: 0ad77fbf77248808ff1c958f3c9682f111d47d94095481397be3fa92c34a614b`
+- `GPStudio.Setup.V1.2.14.EXE`: `SHA-256: 2e6655f7b2d3e592cdab75aa737ed871a1380dcfd79bbcf803ad692ce0ca7621`
 
 ---
 
