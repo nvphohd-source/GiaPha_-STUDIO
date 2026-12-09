@@ -1,32 +1,40 @@
-# GIA PHẢ STUDIO V1.2.14
-**Phần mềm Gia Phả Điện Tử & Quản Lý Dòng Họ Ngoại Tuyến (100% Offline trên Windows)**
+# GIA PHẢ STUDIO (GPStudio) — V1.2.15
 
-> **Tinh thần chia sẻ cộng đồng:** Gia Phả Studio được xây dựng với tâm huyết gìn giữ cội nguồn và chia sẻ **hoàn toàn miễn phí** tới bạn bè, các dòng họ trong xã và cộng đồng yêu thích văn hóa gia phả Việt Nam. Phần mềm **không kinh doanh, không thu phí** dưới mọi hình thức.
-
----
-
-## Điểm mới nổi bật ở phiên bản V1.2.14
-- **Mẫu in / Xuất PDF / Xuất Text Unicode chuyên sâu cho "Lá Số Tử Vi & Vận hạn năm":** Xuất trọn vẹn Trang 1 Lá số 12 cung truyền thống (đánh dấu đậm cung Mệnh – Thân, có đường trỏ SVG Tam phương – Tứ chính chuẩn xác) kèm đầy đủ Tổng quan, Luận giải tất cả 12 cung và Toàn bộ Vận hạn năm.
-- **Kết xuất In / PDF / Text Unicode cho toàn bộ tab "Tra cứu Lý Số":** Bản in khổ A4 nền trắng thân thiện máy in, đầu trang và chân trang 1 dòng cân đối kèm lưu ý tham khảo rõ ràng; xuất tệp `.txt` UTF-8 chuẩn tiếng Việt.
-- **Cập nhật phiên bản mới 1 chạm ngay trong ứng dụng (`About`):** Chủ động kiểm tra và tải trực tiếp đúng bản đang dùng (Portable hoặc Setup), tự khởi chạy bản mới an toàn và tự dọn sạch tệp cài/tệp cũ thừa (vẫn giữ chuẩn 100% ngoại tuyến mặc định).
-- **Nâng cấp Tab Phụ khảo & Dữ liệu mẫu DEMO toàn diện:** Cho phép Admin/Biên tập viên sửa sự kiện & đổi ảnh trong *Phòng trưng bày dòng tộc*; phóng to và chuyển nhiều ảnh (`< >`) ở 5 phân hệ Biên niên; nạp trọn bộ dữ liệu mẫu kèm ảnh thật cho đủ 6 phân hệ Phụ khảo cùng Tiểu sử, Phả ký, Tộc ước DEMO chuẩn mới.
-- **Chuẩn hóa Mốc Mừng thọ & Hoàn thiện giao diện:** Thống nhất quy chuẩn bậc thọ (**Hạ thọ** 70–79, **Thượng thọ** 80–89, **Đại thọ** 90–99, **Bách thọ** từ 100 tuổi trở lên mừng hằng năm); bổ sung nút **Thoát ứng dụng** an toàn, sửa triệt để lỗi treo Menu Tài khoản, tối ưu tương phản nhãn cột điều hướng trên cả 4 giao diện và bổ sung 16 nguồn tài liệu tham khảo trong `About`.
+**Phần mềm Quản lý Gia phả, Phả đồ, Phả ký – Tộc ước, Tài chính Dòng họ & Tra cứu Lý số 100% Offline cho Windows.**  
+*Chia sẻ miễn phí 100% vì cộng đồng — Không thu phí, không quảng cáo, bảo mật dữ liệu tuyệt đối trên máy tính cá nhân.*
 
 ---
 
-## 1. Tính năng nổi bật
-- **Quản lý Phả hệ & Quan hệ phức tạp:** Hỗ trợ đầy đủ Nội tộc, Ngoại tộc, Dâu/Rể, Con nuôi, đa thê (quy tắc Trọng Đích / Theo năm sinh), ly hôn – tái hôn – tái giá và chỉ định người thừa tự, cúng giỗ.
-- **4 chế độ Phả đồ & In ấn Vector:** Sơ đồ Cây, Sơ đồ Phẳng, Mindmap, Bong bóng; hỗ trợ in sách A4/A3 đóng gáy và ghép tấm lớn treo Từ đường không vỡ nét.
-- **Biên soạn tự động:** Tự động sinh Tiểu sử chuẩn văn phong gia phả, Phả ký (10 phần), Tộc ước (15 phần) và Tra cứu Danh xưng 3 miền (Bắc – Trung – Nam).
-- **Tài chính dòng họ & Phụ khảo:** Quản lý Suất đinh, Quỹ Dòng họ, Quỹ Khuyến học, Sổ Cho vay lấy lãi, Khóa sổ năm, Xuất Excel và 6 phân hệ Phụ khảo (Tu bổ, Mừng thọ, Khuyến học, Họp mặt, Văn hóa – Thiện nguyện, Phòng trưng bày ảnh).
-- **Tra cứu Lý Số, Tử Vi & Lịch Vạn Niên Offline:** Hoạt động hoàn toàn không cần Internet theo chuẩn lịch Việt Nam (UTC+7), hỗ trợ in Lá số trọn bộ, xuất PDF và xuất Text Unicode.
-- **An toàn dữ liệu:** Lưu trữ cục bộ 100% trên máy tính người dùng, mã hóa thông tin nhạy cảm (`AES-256-GCM`), sao lưu & khôi phục trọn gói bằng 1 tệp `.ZIP`, phân quyền 4 cấp kèm Mã Khôi Phục Khẩn Cấp (`RCV-...`).
+## 1. Điểm mới nổi bật ở phiên bản V1.2.15
+
+- **Sổ Tay Hướng Dẫn Sử Dụng (F1) hoàn toàn mới (12 Chương):** Tái cấu trúc mạch lạc theo đúng trình tự vận hành từ lúc khởi tạo CSDL đến khi in sách đóng gáy; mở đúng chương theo màn hình hoặc hộp thoại đang đứng; hỗ trợ tìm kiếm tiếng Việt không dấu và xuất bản in PDF đóng gáy đối xứng A4.
+- **Tìm kiếm tiếng Việt không dấu toàn hệ thống & Nâng cấp "Tìm trong cây...":** Gõ không dấu (ví dụ `"Le Tien Du"`) trả về đầy đủ cả có dấu lẫn không dấu trên mọi phân hệ. Trên cả 4 chế độ Phả đồ (*Sơ đồ cây, Sơ đồ phẳng, Mindmap, Bong bóng*), tự động tô sáng nổi bật, tự trượt tâm màn hình, tự phóng lên `80%` kèm điều hướng `< 1/N >` (`Enter` / `Shift + Enter`).
+- **Nhập Ngày giỗ (Âm lịch) mặc định & Quy đổi 2 chiều tức thì:** Ưu tiên nhập **Ngày giỗ (Âm lịch)** trước kèm tùy chọn **Tháng nhuận**, tự động quy đổi 2 chiều tức thì với **Ngày mất (Dương lịch)**.
+- **Trường trung lập "Ghi chú bổ sung" & Chuẩn hóa nhận diện Liệt sĩ / Tử sĩ:** Bố trí ngang hàng `50/50` với *Nơi an táng*, tách bạch chuẩn xác `LIỆT SĨ` (`Liệt sĩ / Liệt sỹ`) và `TỬ SĨ` (`Tử sĩ / Tử sỹ`) trên chính hồ sơ thành viên, chấm dứt hoàn toàn việc gắn nhầm nhãn từ tiểu sử cha mẹ.
+- **Chủ động biên soạn & Đồng bộ văn bản hàng loạt:** Bổ sung cặp tùy chọn loại trừ **`Cố định tiểu sử`** ↔ **`Tự động soạn tiểu sử`** trên từng hồ sơ và 3 nút biên soạn hàng loạt (*Tiểu sử, Phả ký, Tộc ước*) trong **Hệ thống → Đồng bộ dữ liệu** (tự động bỏ qua các mục đã cố định/khóa).
+- **Hoàn thiện giao diện & sửa triệt để lỗi hiển thị:**
+  - Đồng nhất trạng thái sống/mất trên bảng **Tôn vinh các cụ cao niên trong họ** (tự làm sạch ngày mất cũ khi chuyển từ *Đã qua đời* về *Còn sống*).
+  - Khôi phục nút **`Lịch vạn niên`** bật/tắt 2 lần trên thanh tiêu đề (bấm lần 2 đóng lịch và trả về đúng màn hình & vị trí xuất phát; vô hiệu hóa bấm nhầm trên ô Lịch ngày).
+  - Phóng to rõ nét tiêu đề khung `About` & Popup VietQR; trang bìa **Phả ký** bỏ chữ tiền tố *"Nguyên quán"* và in đậm nổi bật địa chỉ dòng họ.
+  - Sửa dứt điểm lỗi tooltip kép khi bấm `?`, xóa nhãn mức khuyến học thừa trên Phiếu Thu/Chi và sửa triệt để lỗi khuất danh sách xổ xuống ở *Danh mục Trình độ Văn hóa & Chuyên môn*.
 
 ---
 
-## 2. Tải về 2 phiên bản cài đặt (Windows 10 / 11 – 64-bit)
+## 2. Tính năng cốt lõi
 
-Truy cập mục **[Releases (Bản mới nhất)](../../releases/latest)** để tải một trong hai bộ cài bên dưới (mục **Assets**):
+- **Quản lý Phả hệ & Đồng bộ 5 bước:** Chuẩn định danh kép, hỗ trợ đa thê (*Đích – Thứ*), ly hôn/tái giá, con nuôi, mở nhánh ngoại, tự động rà soát 6 nhóm sai lệch, đánh mã thành viên ổn định và xác định Trưởng tộc / Trưởng chi / Người thờ cúng.
+- **4 Chế độ Phả đồ & In Vector A4/A3:** *Sơ đồ cây, Sơ đồ phẳng, Mindmap, Bong bóng*; xuất PDF Vector sắc nét (đóng sách theo nhánh hoặc in ghép tấm toàn phả treo Từ đường).
+- **Sách Phả ký (10 chương) & Tộc ước (15 mục):** Tự động biên soạn từ dữ liệu thật, xuất Prompt AI kèm JSON số liệu, khóa chương niêm phong và in 2 mặt đối xứng đóng gáy dày.
+- **Ngoại phả & Phụ khảo:** Tra cứu danh xưng 3 miền (Bắc – Trung – Nam + thổ ngữ), lịch Giỗ chạp & Tưởng niệm 27/7, Danh sách Mừng thọ 4 bậc (`70–79`, `80–89`, `90–99`, `≥100`), Thống kê gia tộc, Biên niên sử & Phòng trưng bày ảnh.
+- **Tài chính Dòng họ minh bạch:** Quản lý Suất đinh, Quỹ Dòng họ, Quỹ Khuyến học, Sổ Cho Vay (khóa chặn vượt tồn quỹ), Khóa sổ năm, xuất Excel (`.xlsx`) & Báo cáo công khai A4 có 3 cột chữ ký.
+- **Lịch Vạn Niên & Tra cứu Lý số:** Xem ngày tốt đối chiếu Bát tự, Thần số học, Tứ trụ, Lá số Tử vi & Vận hạn năm (bàn 4×4 + luận giải 12 cung), Phong thủy Bát trạch, Hợp hôn, Đặt tên, Văn khấn Gia tiên, Mượn tuổi & Xông đất; xuất đồng bộ **In A4 / PDF / Text (`.txt`)**.
+- **An toàn & Tiện lợi:** Chạy 100% Offline, mã hóa `AES-256-GCM` thông tin nhạy cảm (CCCD/SĐT/Email), phân quyền 4 cấp, sao lưu/khôi phục trọn gói `.ZIP` và **Cập nhật 1 chạm** ngay trong cửa sổ `About`.
+
+---
+
+## 3. Tải về & Kiểm tra toàn vẹn (V1.2.15)
+
+Tải trực tiếp tại mục **[Releases (V1.2.15)](../../releases/latest)** với 2 phiên bản dành cho Windows 10 / Windows 11 (64-bit):
 
 | Phiên bản | Tệp tải về | Dung lượng | Phù hợp cho ai? |
 | :--- | :--- | :--- | :--- |
@@ -34,40 +42,18 @@ Truy cập mục **[Releases (Bản mới nhất)](../../releases/latest)** đ�
 | **Bản Cài đặt (Installer)** | `GPStudio.Setup.V1.2.14.EXE` | `131 MB` | Cài đặt cố định vào máy tính Windows, tự tạo biểu tượng ngoài màn hình Desktop & Start Menu. |
 
 **Mã kiểm tra toàn vẹn SHA-256:**
-- `GPStudio.Portable.V1.2.14.EXE`: `SHA-256: 0ad77fbf77248808ff1c958f3c9682f111d47d94095481397be3fa92c34a614b`
-- `GPStudio.Setup.V1.2.14.EXE`: `SHA-256: 2e6655f7b2d3e592cdab75aa737ed871a1380dcfd79bbcf803ad692ce0ca7621`
+- `GPStudio.Portable.V1.2.14.EXE`: `SHA-256: ada5c2801b046bf01aab8e5b2ada924445ede123b53bd31140b92d7af4f0411a`
+- `GPStudio.Setup.V1.2.14.EXE`: `SHA-256: 995aa51c1ebe99286d83966b827ab42635af9a314bb738fffd7dbffb4d3ad9be`
 
 ---
 
-## 3. Hướng dẫn cài đặt & sử dụng lần đầu
+## 4. Hướng dẫn cài đặt & Kích hoạt nhanh
 
-### Bước 1: Mở phần mềm (Lưu ý Windows SmartScreen)
-Do phần mềm chia sẻ miễn phí cộng đồng chưa mua chứng chỉ số thương mại, lần đầu mở tệp `.EXE`, Windows có thể hiện bảng xanh **"Windows protected your PC"**:
-1. Bấm vào dòng chữ nhỏ **More info** *(Thông tin thêm)*.
-2. Bấm nút **Run anyway** *(Vẫn chạy)* để mở phần mềm bình thường.
+1. **Vượt cảnh báo Windows SmartScreen lần đầu:** Do phần mềm chia sẻ miễn phí không mua chứng thư số thương mại, lần đầu chạy tệp `.EXE` nếu Windows hiện bảng xanh *Windows protected your PC*, hãy bấm **`More info`** → **`Run anyway`** (xem chi tiết tại tệp `HUONG_DAN_CAI_DAT.txt`).
+2. **Trải nghiệm ngay Dữ liệu DEMO:** Tại màn hình kích hoạt, bấm nút **`Điền mã Demo`** (hoặc nhập Username: `demo` / Mã kích hoạt: `ABCDE-ABCDE-ABCDE`).
+3. **Nhận Mã bản quyền chính thức (Miễn phí 100%):** Nhắn *Tên dòng họ / Người đăng ký* cho tác giả để nhận mã kích hoạt Offline vĩnh viễn:
+   - **Tác giả:** Nguyễn Văn Phơ
+   - **Zalo / Điện thoại:** `0976.913.318`
+   - **Email:** `nvphohd@gmail.com`
 
-- **Với Bản Portable:** Nên đặt tệp `.EXE` vào một thư mục riêng (ví dụ: `D:\GiaPhaStudio\`) rồi nhấp đúp để chạy. Toàn bộ dữ liệu sẽ tự động lưu gọn trong thư mục `data/` nằm ngay cạnh tệp `.EXE`.
-- **Với Bản Cài đặt (Installer):** Nhấp đúp tệp `GPStudio.Setup.V1.2.14.EXE` → bấm **Next / Install** để hoàn tất → mở biểu tượng **Gia Phả Studio** trên Desktop.
 
-### Bước 2: Trải nghiệm ngay bằng Dữ liệu DEMO có sẵn
-Cả 2 bộ cài đều đã tích hợp sẵn **CSDL Dữ liệu mẫu DEMO** (dòng họ mẫu nhiều thế hệ, đầy đủ phả đồ, tài chính, 6 phân hệ Phụ khảo kèm ảnh tư liệu và Tiểu sử/Phả ký/Tộc ước chuẩn mới):
-- Tại màn hình Kích hoạt lần đầu, bấm nút **"Điền mã Demo"** (hoặc tự nhập Tên người dùng: `demo` • Mã: `ABCDE - ABCDE - ABCDE`) → bấm **Kích Hoạt Bản Quyền**.
-- Có thể chuyển đổi qua lại giữa **Chế độ DEMO** và **Dữ liệu Chính thức** bất cứ lúc nào trong mục **Hệ thống → Cấu hình Hệ thống → Tab 4**.
-
-### Bước 3: Lưu ý quan trọng khi nhập dữ liệu chính thức
-- Khi khởi tạo tài khoản Quản trị Tối cao đầu tiên, hãy **in ra giấy hoặc ghi chép cẩn thận Mã Khôi Phục Khẩn Cấp (`RCV-...`)** kẹp vào sổ gia phả phòng khi quên mật khẩu.
-- Định kỳ vào **Hệ thống → Cấu hình Hệ thống → Cấu hình Dữ liệu → Sao lưu trọn gói (.ZIP)** và lưu thêm 1 bản ra USB hoặc Google Drive để bảo vệ tư liệu dòng họ lâu dài.
-
----
-
-## 4. Nhận Key kích hoạt chính thức (Hoàn toàn miễn phí)
-
-Phần mềm cung cấp **Key kích hoạt miễn phí 100%** cho bạn bè, các dòng họ và cộng đồng sử dụng lâu dài (mỗi Key gắn theo tên dòng họ / người đăng ký và chạy ngoại tuyến vĩnh viễn).
-
-Quý vị cần cấp Key cài đặt chính thức, vui lòng liên hệ trực tiếp Tác giả và gửi kèm **Tên người dùng / Tên dòng họ muốn đăng ký**:
-
-- **Tác giả:** Nguyễn Văn Phơ
-- **Email:** `nvphohd@gmail.com`
-- **Zalo / Điện thoại:** `0976.913.318`
-
-*Chúc các dòng họ xây dựng được bộ Gia Phả trang trọng, bền vững và gắn kết muôn đời con cháu!*
