@@ -1,55 +1,81 @@
-# GIA PHẢ STUDIO (GPStudio) — V1.2.16
+# 🏮 Gia Phả Studio — V1.2.17
 
-**Phần mềm Quản lý Gia phả, Phả đồ, Phả ký – Tộc ước, Tài chính Dòng họ & Tra cứu Lý số 100% Offline cho Windows.**  
-*Chia sẻ miễn phí 100% vì cộng đồng — Không thu phí, không quảng cáo, bảo mật dữ liệu tuyệt đối trên máy tính cá nhân.*
+**Bộ công cụ số hóa Gia Phả toàn diện cho dòng họ Việt**  
+*Chạy 100% Offline • Bảo mật dữ liệu cá nhân • Miễn phí vĩnh viễn vì cộng đồng*
 
----
-
-## 1. Điểm mới & Cải tiến nổi bật ở phiên bản V1.2.16
-
-Phiên bản **V1.2.16** kế thừa toàn bộ tính năng lớn của `V1.2.15` *(Sổ Tay Hướng Dẫn 12 chương `F1`, tìm kiếm tiếng Việt không dấu, quy đổi Âm–Dương 2 chiều, trường trung lập Ghi chú bổ sung & biên soạn hàng loạt)* và tập trung siết chặt độ chính xác nghiệp vụ, kế toán và bảo mật sau đợt kiểm thử chuyên sâu 8 giai đoạn:
-
-- **Chuẩn hóa Lịch Giỗ ngày 30 vào tháng thiếu & Sự kiện Dương lịch:** Tự động quy chiếu ngày giỗ `30 Âm lịch` sang ngày `29` trong các năm có tháng thiếu 29 ngày *(kèm chú thích rõ ràng)*, hỗ trợ chính xác cờ tháng nhuận (`death_lunar_leap`) và hiển thị đầy đủ các sự kiện tùy chỉnh Dương lịch thường niên.
-- **Đồng bộ tự động Suất đinh ↔ Quỹ Dòng họ & Giao dịch nguyên tử:** Thu suất đinh 1 chạm hoặc cập nhật phiếu suất đinh tự động sinh/đồng bộ phiếu thu sang **Quỹ Dòng họ** kèm khóa chống sửa/xóa chéo gây lệch sổ; giữ nguyên nghĩa vụ suất đinh cho Nam Nội tộc (vẫn loại trừ Dâu/Rể ly hôn/tái giá); bọc giao dịch SQLite (`Transaction`) cho luồng Import JSON & Sổ Cho Vay.
-- **Tăng độ chuẩn xác Phả hệ, Phả ký & Tiểu sử:** Tách rạch ròi STT sinh khỏi Bước 2 đồng bộ thế hệ/mã (bảo toàn 100% hộ đã khóa STT, hộ đa thê và hộ thiếu năm sinh); ưu tiên danh hiệu vinh danh **Liệt sĩ / Tử sĩ** trong Phả ký & bảo toàn chữ **"nhuận"** trong tiểu sử tự động.
-- **Đồng nhất Lý Số & Cải thiện Tương thích ngược CSDL cũ:** Thống nhất Trụ Giờ **Dạ Tý (`23:00–23:59`)** giữa Tab Tứ Trụ Bát Tự và Tab Lịch Vạn Niên; sửa thứ tự tự động nâng cấp & tự chữa lành `member_type` khi khôi phục các bản sao lưu CSDL từ phiên bản rất cũ (`V1.2.05–V1.2.10`).
-- **Siết chặt Bảo mật, Phân quyền & Hiệu năng:** Chặn tuyệt đối truy cập tệp ngoài thư mục lưu trữ ảnh (`Path Traversal`), thu hồi triệt để token ghi nhớ đăng nhập sau khi Đăng xuất/Đổi mật khẩu, đồng nhất quyền khóa mục **Tộc ước** với **Phả ký**, bảo toàn dấu che mờ `****` trên SĐT/CCCD cho Khách xem & Thủ quỹ, giải phóng bộ nhớ WebAssembly (`stmt.free()`) an toàn và xóa tooltip kép trên nút thu gọn Sidebar.
+- **Phiên bản hiện hành:** `V1.2.17` (Phát hành ngày `10/12/2026`)
+- **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
+- **Tác giả:** Nguyễn Văn Phơ
+- **Trang tải bản phát hành mới nhất:** [GitHub Releases — V1.2.17](https://github.com/nvphohd-source/GiaPha_-STUDIO/releases/tag/V1.2.17)
 
 ---
 
-## 2. Tính năng cốt lõi
+## 📥 Tải về & Kiểm tra toàn vẹn tệp (`SHA-256`)
 
-- **Quản lý Phả hệ & Đồng bộ 5 bước:** Chuẩn định danh kép, hỗ trợ đa thê (*Đích – Thứ*), ly hôn/tái giá, con nuôi, mở nhánh ngoại, tự động rà soát 6 nhóm sai lệch, đánh mã thành viên ổn định và xác định Trưởng tộc / Trưởng chi / Người thờ cúng.
-- **4 Chế độ Phả đồ & In Vector A4/A3:** *Sơ đồ cây, Sơ đồ phẳng, Mindmap, Bong bóng*; xuất PDF Vector sắc nét (đóng sách theo nhánh hoặc in ghép tấm toàn phả treo Từ đường).
-- **Sách Phả ký (10 chương) & Tộc ước (15 mục):** Tự động biên soạn từ dữ liệu thật, xuất Prompt AI kèm JSON số liệu, khóa chương niêm phong và in 2 mặt đối xứng đóng gáy dày.
-- **Ngoại phả & Phụ khảo:** Tra cứu danh xưng 3 miền (Bắc – Trung – Nam + thổ ngữ), lịch Giỗ chạp & Tưởng niệm 27/7, Danh sách Mừng thọ 4 bậc (`70–79`, `80–89`, `90–99`, `≥100`), Thống kê gia tộc, Biên niên sử & Phòng trưng bày ảnh.
-- **Tài chính Dòng họ minh bạch:** Quản lý Suất đinh đồng bộ Quỹ Dòng họ, Quỹ Khuyến học, Sổ Cho Vay (khóa chặn vượt tồn quỹ), Khóa sổ năm, xuất Excel (`.xlsx`) & Báo cáo công khai A4 có 3 cột chữ ký.
-- **Lịch Vạn Niên & Tra cứu Lý số:** Xem ngày tốt đối chiếu Bát tự, Thần số học, Tứ trụ, Lá số Tử vi & Vận hạn năm (bàn 4×4 + luận giải 12 cung), Phong thủy Bát trạch, Hợp hôn, Đặt tên, Văn khấn Gia tiên, Mượn tuổi & Xông đất; xuất đồng bộ **In A4 / PDF / Text (`.txt`)**.
-- **An toàn & Tiện lợi:** Chạy 100% Offline, mã hóa `AES-256-GCM` thông tin nhạy cảm (CCCD/SĐT/Email), phân quyền 4 cấp, sao lưu/khôi phục trọn gói `.ZIP`, Sổ Tay Hướng Dẫn 12 chương (`F1`) và **Cập nhật 1 chạm** ngay trong cửa sổ `About`.
+Chọn 1 trong 2 phiên bản phù hợp nhu cầu sử dụng (dữ liệu hoàn toàn tương thích nhau):
 
----
+| Phiên bản | Khuyên dùng cho | Tên tệp phát hành | Dung lượng | Mã kiểm tra `SHA-256` |
+| :--- | :--- | :--- | :---: | :--- |
+| **Bản Cài đặt (Setup)** | Sử dụng lâu dài trên máy tính cá nhân; có biểu tượng Desktop/Start Menu, tự sao lưu an toàn khi gỡ và hỗ trợ cập nhật ngầm 1 chạm | `GPStudio.Setup.V1.2.17.EXE` | `[~137 MB]` | `[SHA-256: 65d72bea41efc1d06aede3192c7569f3550f07407ea9941a85f9918fb42f51b8]` |
+| **Bản Di động (Portable)** | Chạy ngay không cần cài đặt, dễ chép vào USB mang theo; hỗ trợ cập nhật 1 chạm kèm hộp thông báo tiến trình | `GPStudio.Portable.V1.2.17.EXE` | `[~102 MB]` | `[SHA-256: 41b5f713dcddc2caf15d449b11004a80282f19bae0314974ed4f570faf950332]` |
 
-## 3. Tải về & Kiểm tra toàn vẹn (V1.2.16)
-
-Tải trực tiếp tại mục **[Releases (V1.2.16)](../../releases/latest)** với 2 phiên bản dành cho Windows 10 / Windows 11 (64-bit):
-
-| Phiên bản | Tên tệp | Dung lượng | Đặc điểm |
-| :--- | :--- | :---: | :--- |
-| **Portable (Chạy ngay)** | `GPStudio.Portable.V1.2.16.EXE` | `102 MB` | Không cần cài đặt, chép vào thư mục riêng hoặc USB chạy ngay. |
-| **Installer (Cài đặt)** | `GPStudio.Setup.V1.2.16.EXE` | `136 MB` | Cài đặt cố định vào Windows, tự tạo lối tắt Desktop & Start Menu. |
-
-**Mã kiểm tra toàn vẹn `SHA-256`:**
-- `GPStudio.Portable.V1.2.16.EXE`: `SHA-256: 26a255333105f6364c0e31a191286615875d7498273e6a892aff24762d7fab7f`
-- `GPStudio.Setup.V1.2.16.EXE`: `SHA-256: bcbe72b8f0fbb6d4ce098a64b2ff328d42cec976c35753625e3b942383898035`
+> **Lưu ý khi mở lần đầu trên Windows:** Vì đây là phần mềm miễn phí phi thương mại (chưa mua chứng chỉ ký số trả phí), Windows SmartScreen có thể hiện bảng cảnh báo xanh *"Windows protected your PC"*. Quý vị chỉ cần bấm **More info (Thông tin thêm)** → **Run anyway (Vẫn chạy)** để cài đặt/mở bình thường.
 
 ---
 
-## 4. Hướng dẫn cài đặt & Kích hoạt nhanh
+## ✨ Có gì mới trong phiên bản V1.2.17
 
-1. **Vượt cảnh báo Windows SmartScreen lần đầu:** Do phần mềm chia sẻ miễn phí không mua chứng thư số thương mại, lần đầu chạy tệp `.EXE` nếu Windows hiện bảng xanh *Windows protected your PC*, hãy bấm **`More info`** → **`Run anyway`** (xem chi tiết tại tệp `HUONG_DAN_CAI_DAT.txt`).
-2. **Trải nghiệm ngay Dữ liệu DEMO:** Tại màn hình kích hoạt, bấm nút **`Điền mã Demo`** (hoặc nhập Username: `demo` / Mã kích hoạt: `ABCDE-ABCDE-ABCDE`).
-3. **Nhận Mã bản quyền chính thức (Miễn phí 100%):** Nhắn *Tên dòng họ / Người đăng ký* cho tác giả để nhận mã kích hoạt Offline vĩnh viễn:
-   - **Tác giả:** Nguyễn Văn Phơ
-   - **Zalo / Điện thoại:** `0976.913.318`
-   - **Email:** `nvphohd@gmail.com`
-   - 
+Phiên bản `V1.2.17` tập trung tối đa vào **an toàn cấu trúc phả hệ**, **chuẩn mực văn hóa gia phả Việt Nam** và **bảo vệ dữ liệu 2 lớp chống mất CSDL ngoài ý muốn**:
+
+### 1. Khiên chặn 2 tầng bảo vệ cấu trúc cây Phả hệ (Fix P-0)
+- **Công tắc an toàn "Cho phép bổ sung quan hệ" (mặc định TẮT):** Đặt trong *Cấu hình Gia phả* để ưu tiên quy trình nhập chuẩn từ gốc xuống ngọn (*Cha → Mẹ → Con*), hạn chế tối đa thao tác nối nhầm làm vỡ cây.
+- **Nâng cấp hộp thoại "Thêm quan hệ" tách 4 thẻ độc lập:** Phân tách rõ `Cha` | `Mẹ` | `Vợ` (hoặc `Chồng`) | `Con cái`, lọc ứng viên chặt chẽ theo đúng Đời, Chi, Giới tính và Phân loại (`Nội tộc`, `Ngoại tộc`, `Con nuôi`, `Dâu`, `Rể`). Hỗ trợ chọn thêm nhiều con cùng lúc và tự động bỏ qua con đã có.
+- **Khóa chặn triệt để mọi quan hệ vô lý ở cả Giao diện & Máy chủ:** Chặn vòng lặp huyết thống mọi độ sâu, chặn tự nối chính mình, chặn quá 1 Cha / 1 Mẹ, chặn nối chéo 2 hộ cha mẹ khác nhau, chặn hôn nhân cùng giới / trực hệ / cận huyết 3 đời / thông gia trực hệ, chặn nghịch lý năm sinh–năm mất (vẫn cho phép con di phúc sinh sau năm cha mất tối đa 1 năm), và khóa thao tác sửa giới tính/năm sinh gây phá vỡ quan hệ hiện hữu.
+- **Nâng cấp Kiểm toán Phả hệ:** Bổ sung nhóm **"Lỗi quan hệ bất hợp lý (Nghiêm trọng)"** giúp tự động quét và chỉ đích danh các liên kết hỏng từ dữ liệu cũ.
+
+### 2. Chuẩn hóa biên soạn Tiểu sử & Phả ký theo phong tục Việt Nam
+- **Phân định chính xác danh vị hôn phối:** Tự động đối chiếu mốc niên đại để nhận diện đúng **Nguyên phối – Kế thất (tục huyền)** kể cả khi cả hai cụ bà đều đã khuất, và gọi trang trọng **Chính thất (bà cả) – Thứ thất (bà hai / bà ba)** cho trường hợp đa thê truyền thống xưa (loại bỏ hoàn toàn chữ khẩu ngữ *"(vợ hai)"*).
+- **Tùy chọn "Danh vị hôn phối" linh hoạt:** Cho phép chọn tường minh (*Tự động theo niên đại / Nguyên phối / Kế thất / Thứ thất / Tái hôn*) trên từng liên kết hôn nhân.
+- **Phân tách danh sách con theo từng người mẹ:** Trong tiểu sử người chồng có nhiều đời vợ, trình bày rõ con của từng bà theo dòng thời gian; tinh chỉnh câu nối tiểu sử con cái, câu phụng thờ bề trên và câu kết trang nhã cho người mất sớm dưới 50 tuổi (`hưởng dương`).
+
+### 3. Bảo vệ dữ liệu 2 lớp chống mất CSDL khi gỡ cài đặt & Tự chữa lành DB
+- **Lớp 1 — Cứu dữ liệu nóng ngay trong trình gỡ cài đặt:** Khi gỡ ứng dụng thật (bỏ qua khi cập nhật ngầm), trình gỡ tự động sao lưu toàn bộ CSDL (`.db`), cấu hình và ảnh đại diện ra thư mục đặt tên trung lập `SaoLuu_GiaPha_AnToan` (nằm ngoài thư mục cài đặt), tránh bị các công cụ dọn rác bên thứ 3 (Revo Uninstaller, IObit Uninstaller, Geek Uninstaller) xóa sạch dữ liệu gia phả.
+- **Lớp 2 — Két sắt Auto-Backup xoay vòng & Khôi phục 1 chạm:** Áp dụng cho cả bản **Setup** và **Portable**, tự động sao lưu xoay vòng **5 bản gần nhất** cùng ảnh đại diện vào `Documents\SaoLuu_GiaPha_AnToan\AutoBackup\`. Khi cài lại trên máy mới hoặc thư mục `data/` bị xóa trắng, phần mềm tự động dò thấy và bật hộp thoại **Khôi phục 1 chạm**.
+- **Tự làm sạch dữ liệu mồ côi (Self-Healing):** Tự động dọn các liên kết thừa trỏ tới hồ sơ đã xóa khi mở CSDL cũ, xóa tường minh theo Transaction SQLite và lọc chặt khóa ngoại khi khôi phục JSON — khắc phục dứt điểm lỗi chặn lưu ở một số hồ sơ Khởi tổ cũ.
+
+### 4. Chuẩn hóa Form nhập liệu, Giao diện & Trải nghiệm cập nhật
+- **Thông báo tiến trình tiếng Việt cho Update bản Portable:** Bổ sung hộp thông báo 3 bước tông giấy dó – đỏ son (đồng bộ với bản Setup) trong quá trình cập nhật 10–15 giây, kèm cơ chế tự hoàn tác nếu tệp bị khóa, không chớp màn hình đen.
+- **Bảo toàn 100% thông tin Ngày mất & Giỗ chạp khi bỏ tích "Đã qua đời":** Không xóa trắng dữ liệu ngày giỗ/mộ phần khi bấm nhầm, đồng thời đảm bảo tuyệt đối không rò rỉ lịch giỗ hay huy hiệu liệt sĩ khi đang ở trạng thái *Còn sống*.
+- **Gỡ bỏ lỗi hiển thị `"Mộ tại: Nhà thờ họ"`:** Đồng bộ giữa Trang chủ và trang Sự kiện — chỉ hiển thị `"Mộ tại: ..."` khi người dùng thực sự nhập vị trí mộ phần.
+- **Tối ưu Form nhập liệu & tương phản màu sắc:** Ẩn mục chọn Vợ/Chồng khi tuổi `< 16` (vẫn hiện khi bỏ trống năm sinh), lọc đích danh theo Chi & Đời đã chọn, và nâng độ tương phản dòng hướng dẫn *Nhánh nữ xuất giá* rõ nét trên cả giao diện Sáng, Giấy dó và Tối.
+
+---
+
+## 🌟 Tính năng cốt lõi của Gia Phả Studio
+
+- **Kết nối huyết thống & Phả đồ trực quan:** Quản lý Phả hệ không giới hạn đời/chi, tự động đánh mã thành viên & STT, xem 4 chế độ Phả đồ (Cây phả hệ, Sơ đồ tư duy, Bảng thống kê, Phả đồ in ấn khổ lớn Vector/PDF), tra cứu danh xưng 3 miền.
+- **Tự động hoàn toàn biên soạn sách Gia phả:** Tự động biên soạn **Tiểu sử thành viên**, **Phả ký dòng họ** và **Tộc ước** chuẩn văn phong truyền thống, sẵn sàng xuất in ấn.
+- **Gìn giữ nề nếp & Tài chính dòng họ:** Nhắc **Giỗ chạp – Mừng thọ** tự động theo Âm lịch (hỗ trợ chuẩn tháng nhuận 1900–2100), quản lý **Quỹ họ – Suất đinh – Khuyến học – Sổ cho vay – Khóa sổ năm**, tích hợp **Lịch Vạn Niên & Tra cứu Lý số**.
+- **An tâm tuyệt đối:** Hoạt động 100% không cần Internet (chỉ dùng mạng khi người dùng bấm kiểm tra bản cập nhật), dữ liệu lưu cục bộ trên máy cá nhân, hỗ trợ sao lưu/khôi phục `.ZIP` và mã hóa bảo mật `AES-256-GCM`.
+
+---
+
+## 🧪 Chất lượng kiểm định (`V1.2.17`)
+
+- Đạt **95 / 95 ca kiểm thử tự động (100% PASSED — 0 FAILED — 0 WARNING)** trên chuỗi 10 giai đoạn chuyên sâu (tương thích ngược CSDL, stress-test 6 đời, lịch Âm–Dương 1900–2100, hiệu năng tìm kiếm & kiểm toán trên 1.500 thành viên, tài chính, mã hóa AES-256-GCM, khiên chặn quan hệ P-0 và két sắt 2 lớp).
+
+---
+
+## 📜 Lịch sử các phiên bản trước
+
+- **V1.2.16:** Việt hóa 100% trình cài đặt NSIS kèm màn hình chào mừng tông giấy dó – đỏ son; bổ sung chế độ cập nhật ngầm 1 chạm kèm hộp thông báo tiến trình tiếng Việt cho bản Setup.
+- **V1.2.15:** Hoàn thiện bộ kiểm thử xuyên đêm 8 giai đoạn, chuẩn hóa trường ghi chú tạ thế trung lập (`deathNote`), tối ưu biên soạn tiểu sử/phả ký hàng loạt và Tôn vinh các cụ cao niên.
+
+---
+
+## ❤️ Tác giả & Giấy phép
+
+Phần mềm **Gia Phả Studio** được phát triển và chia sẻ **miễn phí vĩnh viễn** nhằm mục đích gìn giữ cội nguồn, kết nối huyết thống và hỗ trợ các dòng họ Việt số hóa gia phả thuận tiện, an toàn.
+
+- **Tác giả:** Nguyễn Văn Phơ
+- **Báo lỗi & góp ý:** Vui lòng mở mục **Issues** trực tiếp trên kho lưu trữ [GitHub GiaPha_-STUDIO](https://github.com/nvphohd-source/GiaPha_-STUDIO/issues).
