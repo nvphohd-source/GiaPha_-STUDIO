@@ -38,10 +38,11 @@ trong hai bộ tệp sau (tính năng và dữ liệu hoàn toàn giống nhau):
      Nhà thờ họ.
 
 2. Bản Chạy ngay không cần cài (GPStudio Portable.EXE / GPStudio.Portable.EXE):
-   - Không cần cài đặt vào hệ thống Windows; chỉ cần chép vào một thư mục
-     riêng trên ổ đĩa hoặc USB mang đi họp họ là mở chạy ngay.
+   - Không cần cài đặt vào hệ thống Windows; chỉ cần đặt trong một thư mục
+     riêng trên ổ đĩa hoặc chép thẳng vào USB / thẻ nhớ mang đi họp họ là
+     mở chạy ngay.
    - Toàn bộ cơ sở dữ liệu, ảnh tư liệu và bản sao lưu sẽ tự động lưu gọn
-     trong thư mục "data" nằm ngay cạnh tệp chạy.
+     trong các thư mục "data" và "local_storage" nằm ngay cạnh tệp chạy.
 
 
 ================================================================================
@@ -74,7 +75,7 @@ BƯỚC 1: GIẢI NÉN GỌN GÀNG TRƯỚC KHI CHẠY (NẾU NHẬN QUA ZALO / 
   đóng gói tệp .exe thành một tệp nén .zip):
   1. Nhấp chuột phải vào tệp nén -> chọn "Extract All..." (hoặc Giải nén).
   2. Chép tệp ứng dụng (.EXE) ra một thư mục ngắn, dễ tìm trên ổ dữ liệu như:
-     D:\GiaPhaStudio\ (tránh chạy trực tiếp bên trong tệp nén hoặc thư mục
+     D:\GiaPha_Studio\ (tránh chạy trực tiếp bên trong tệp nén hoặc thư mục
      lồng quá nhiều lớp).
 
 BƯỚC 2: GỠ KHÓA NGUỒN GỐC TỆP (UNBLOCK)
@@ -100,19 +101,54 @@ BƯỚC 3: VƯỢT QUA MÀN HÌNH XANH WINDOWS SMARTSCREEN
 BƯỚC 4: HOÀN TẤT THEO TỪNG LOẠI BẢN TẢI VỀ
 --------------------------------------------------------------------------------
 * Trường hợp A — Nếu bạn dùng Bản Cài đặt (GPStudio Setup):
-  - Chương trình cài đặt được thiết lập mặc định cài vào ổ dữ liệu:
-    D:\GIAPHA (hoặc E:\GIAPHA nếu máy không có ổ D).
+  - Chương trình cài đặt (giao diện tiếng Việt) được thiết lập mặc định cài
+    vào ổ dữ liệu: D:\GIAPHA (hoặc E:\GIAPHA nếu máy không có ổ D).
   - Khuyến nghị: NÊN GIỮ NGUYÊN đường dẫn trên ổ D:\ (tránh cài vào ổ C:\)
     để sau này nếu máy tính có phải cài lại Windows thì toàn bộ cơ sở dữ liệu
     gia phả của dòng họ vẫn còn nguyên vẹn.
-  - Bấm "Next" -> "Install" -> "Finish" để hoàn tất, sau đó mở biểu tượng
-    "Gia Phả Studio" ngoài màn hình Desktop.
+  - Bấm "Tiếp theo" (Next) -> "Cài đặt" (Install) -> "Hoàn tất" (Finish),
+    sau đó mở biểu tượng "Gia Phả Studio" ngoài màn hình Desktop.
 
 * Trường hợp B — Nếu bạn dùng Bản Chạy ngay (GPStudio Portable):
-  - Đặt tệp "GPStudio Portable.EXE" vào riêng một thư mục cố định (ví dụ:
-    D:\GiaPhaStudio\) và nhấp đúp mở lên dùng trực tiếp.
-  - Lưu ý: Không xóa thư mục "data" tự sinh ra bên cạnh tệp chạy vì đây là
-    nơi lưu toàn bộ sổ sách và ảnh gia phả của bạn.
+  Để bảo vệ dữ liệu gia phả khỏi lỗi phân quyền Windows hoặc bị xóa nhầm khi
+  dọn rác máy tính, bản Portable tích hợp sẵn cơ chế kiểm tra vị trí an toàn
+  ngay khi khởi chạy theo 3 mức sau:
+
+  1. Vị trí KHUYÊN ĐẶT (Chạy thẳng ngay lập tức):
+     - Trên máy tính: Tạo một thư mục riêng cố định trên ổ dữ liệu (ví dụ:
+       D:\GiaPha_Studio\ hoặc Documents\GiaPha_Studio\), chép tệp
+       "GPStudio Portable.EXE" vào trong đó và nhấp đúp mở dùng trực tiếp.
+     - Trên USB / Thẻ nhớ: Được phép chép và chạy trực tiếp ngay tại thư mục
+       gốc của USB hoặc thẻ nhớ (ví dụ: G:\GPStudio Portable.EXE) để tiện
+       mang theo khi họp họ.
+
+  2. Các vị trí phần mềm TỰ ĐỘNG CHẶN để bảo vệ dữ liệu:
+     - Không chạy bản Portable trực tiếp tại thư mục gốc ổ cứng cố định trong
+       máy (C:\, D:\, E:\, F:\...) để tránh rải thư mục "data" ra gốc ổ đĩa
+       dễ bị nhìn nhầm là tệp rác rồi xóa mất.
+     - Không chạy trong các thư mục hệ thống Windows (C:\Windows,
+       Program Files, Program Files (x86), ProgramData) do dễ bị Windows chặn
+       quyền ghi UAC khiến không lưu được cơ sở dữ liệu.
+     - Không mở chạy trực tiếp bên trong tệp nén (.zip / .rar), thư mục tạm
+       (%TEMP%) hoặc ổ đĩa chỉ đọc (CD/DVD).
+     - Cách xử lý 1 chạm: Nếu bạn vô tình mở tệp ở các vị trí trên, phần mềm
+       sẽ hiện hộp thoại tiếng Việt giải thích rõ và có sẵn nút
+       "Tự động chuyển vào thư mục an toàn" — chỉ cần bấm vào nút này, chương
+       trình sẽ tự tạo thư mục D:\GiaPha_Studio\ (hoặc
+       Documents\GiaPha_Studio\), chép tệp chạy sang đó và tự khởi động lại
+       ngay (tuyệt đối không xóa dữ liệu cũ nếu có).
+
+  3. Lưu ý khi mở trực tiếp trong "Downloads" (Tải xuống) hoặc "Desktop":
+     - Do nhiều người có thói quen dọn rác thư mục Downloads / Desktop dễ xóa
+       nhầm thư mục dữ liệu "data", phần mềm sẽ hiện hộp nhắc nhẹ khuyên nên
+       đưa vào thư mục riêng.
+     - Bạn có thể bấm "Tự chuyển sang thư mục an toàn" (khuyên dùng), hoặc
+       bấm "Vẫn chạy tại đây" (phần mềm sẽ ghi nhớ lựa chọn theo đúng đường
+       dẫn này để không hiện nhắc lại ở các lần mở sau).
+
+  4. Lưu ý quan trọng khi sử dụng Bản Portable:
+     - Không xóa thư mục "data" và "local_storage" tự sinh ra bên cạnh tệp
+       chạy vì đây là nơi lưu toàn bộ sổ sách và ảnh tư liệu gia phả của bạn.
 
 
 ================================================================================
@@ -179,17 +215,19 @@ PHẦN 6: HƯỚNG DẪN SỬ DỤNG NHANH, CẬP NHẬT & BẢO VỆ DỮ LIỆ
      chủ động mở mục "About" (góc dưới cột trái) và bấm "Kiểm tra phiên bản
      mới".
    - Khi có bản nâng cấp, hệ thống tự nhận diện đúng bản Portable hoặc Setup
-     bạn đang dùng, tải về an toàn, khởi chạy bản mới và dọn sạch tệp thừa
-     mà vẫn giữ nguyên 100% dữ liệu gia phả.
+     bạn đang dùng, tải về an toàn và hiển thị hộp thông báo tiến trình tiếng
+     Việt (chờ khoảng 10 - 15 giây để tự cập nhật, khởi chạy lại bản mới và
+     dọn sạch tệp thừa mà vẫn giữ nguyên 100% dữ liệu gia phả).
 
 4. Ba quy tắc vàng bảo vệ dữ liệu dòng họ:
    - Ghi chép / in giấy Mã Khôi Phục Khẩn Cấp (RCV-...): Ngay khi tạo tài
      khoản Quản trị Tối cao đầu tiên, hãy lưu giữ cẩn thận mã này kẹp vào sổ
      gia phả giấy phòng trường hợp quên mật khẩu đăng nhập.
-   - Sao lưu định kỳ ra bên ngoài máy tính: Sau mỗi đợt cập nhật thành viên
-     hoặc chốt sổ tài chính, vào "Hệ thống" -> "Cấu hình Hệ thống" -> thẻ
-     "Cấu hình Dữ liệu" -> bấm "Tải Về Gói Sao Lưu Trọn Gói (.zip)" và chép
-     tệp .zip cất sang USB hoặc Google Drive cá nhân.
+   - Sao lưu định kỳ ra bên ngoài máy tính: Ngoài cơ chế tự sao lưu an toàn
+     tại thư mục "Documents\SaoLuu_GiaPha_AnToan", sau mỗi đợt cập nhật thành
+     viên hoặc chốt sổ tài chính, hãy vào "Hệ thống" -> "Cấu hình Hệ thống"
+     -> thẻ "Cấu hình Dữ liệu" -> bấm "Tải Về Gói Sao Lưu Trọn Gói (.zip)" và
+     chép tệp .zip cất sang USB hoặc Google Drive cá nhân.
    - Thoát ứng dụng an toàn: Khi làm việc xong, hãy bấm nút "Thoát ứng dụng"
      ở góc dưới cột trái để phần mềm đóng trọn vẹn cơ sở dữ liệu trước khi
      tắt máy tính.
